@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-16 01:17",
+  "started": "2026-12-16 06:07",
   "where": "GitHub Actions",
   "steps": {
     "HARTI bulletins": {
@@ -8,15 +8,7 @@
     },
     "CBSL reports": {
       "ok": true,
-      "new_reports": [
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15"
-      ],
+      "new_reports": [],
       "latest": "2026-12-15"
     },
     "CBSL fallback": {
@@ -69,6 +61,6 @@
       "ok": true
     }
   },
-  "finished": "2026-12-16 01:18",
+  "finished": "2026-12-16 06:08",
   "all_ok": false
 }
