@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-24 17:19",
+  "started": "2026-12-25 12:20",
   "where": "GitHub Actions",
   "steps": {
     "HARTI bulletins": {
@@ -8,8 +8,10 @@
     },
     "CBSL reports": {
       "ok": true,
-      "new_reports": [],
-      "latest": "2026-12-22"
+      "new_reports": [
+        "2026-12-24"
+      ],
+      "latest": "2026-12-24"
     },
     "CBSL fallback": {
       "ok": true,
@@ -43,12 +45,13 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-24"
       ]
     },
     "Open-Meteo rainfall": {
       "ok": true,
-      "latest": "2026-12-24"
+      "latest": "2026-12-25"
     },
     "USD/LKR": {
       "ok": false,
@@ -66,6 +69,6 @@
       "ok": true
     }
   },
-  "finished": "2026-12-24 17:20",
+  "finished": "2026-12-25 12:21",
   "all_ok": false
 }
