@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-27 11:52",
+  "started": "2026-12-27 16:51",
   "where": "GitHub Actions",
   "steps": {
     "HARTI bulletins": {
@@ -67,6 +67,6 @@
       "ok": true
     }
   },
-  "finished": "2026-12-27 11:53",
+  "finished": "2026-12-27 16:52",
   "all_ok": false
 }
