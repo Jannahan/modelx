@@ -4840,3 +4840,12 @@ date,commodity,direction,text
 2026-12-24,TOMATO,up,"Price of Tomato increased in both Pettah and Dambulla markets compared to last Tuesday due to limited supply from Embilipitiya and Dambulla areas, respectively."
 2026-12-28,BEANS,down,"Price of Beans declined in both Pettah and Dambulla markets compared to last Thursday due to favourable supply from Welimada/ Balangoda and Nuwara Eliya/ Sigiriya areas, respectively."
 2026-12-28,CABBAGE,down,"Price of Cabbage declined in both Pettah and Dambulla markets compared to last Thursday due to favourable supply from Nuwara Eliya and Puttalam areas, respectively."
+2026-12-29,CABBAGE,down,"Price of Cabbage declined in both Pettah and Dambulla markets compared to yesterday due to favourable supply from Nuwara Eliya and Puttalam areas, respectively."
+2026-12-29,CARROT,down,Price of Carrot declined in Dambulla market compared to yesterday due to favourable supply from Nuwara Eliya area.
+2026-12-29,GREEN_CHILLI,down,Price of Green Chilli declined in both Pettah and Dambulla markets compared to yesterday due to favourable supply from Sigiriya and Galewela areas.
+2026-12-30,BEANS,up,Price of Beans increased in Dambulla market compared to yesterday due to limited supply from Nuwara Eliya area.
+2026-12-30,CABBAGE,down,Price of Cabbage declined further in Pettah market compared to yesterday due to favourable supply from Puttalam area.
+2026-12-30,CARROT,down,Price of Carrot declined further in Dambulla market compared to yesterday due to favourable supply from Nuwara Eliya area.
+2026-12-31,BEANS,up,Price of Beans increased in Pettah market compared to yesterday due to limited supply from Welimada and Balangoda areas.
+2026-12-31,CABBAGE,up,Price of Cabbage increased in both Pettah and Dambulla markets compared to yesterday due to limited supply from Puttalam area.
+2026-12-31,TOMATO,down,Price of Tomato declined in Dambulla market compared to yesterday due to favourable supply from Sigiriya and Galewela areas.
