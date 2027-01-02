@@ -1,5 +1,5 @@
 {
-  "started": "2027-01-01 18:33",
+  "started": "2027-01-02 12:27",
   "where": "GitHub Actions",
   "steps": {
     "HARTI bulletins": {
@@ -23,7 +23,7 @@
     },
     "Open-Meteo rainfall": {
       "ok": true,
-      "latest": "2027-01-01"
+      "latest": "2027-01-02"
     },
     "USD/LKR": {
       "ok": false,
@@ -41,6 +41,6 @@
       "ok": true
     }
   },
-  "finished": "2027-01-01 18:34",
+  "finished": "2027-01-02 12:28",
   "all_ok": false
 }
